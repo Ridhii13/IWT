@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 20
+
+Description of Experiment:
+A college website has been developed using HTML5 and CSS3, but some elements are incorrectly aligned, links are not working, and the webpage contains HTML and CSS errors. Identify and correct the errors using Browser Developer Tools and validate the corrected HTML and CSS code.
+
+Conclusion:
+Through this practical, I learned how to identify and correct HTML and CSS errors using Browser Developer Tools. I understood how to inspect webpage elements, modify CSS properties, correct navigation links and check browser errors. I also learned how to validate HTML and CSS code using W3C validation tools to ensure that the webpage works correctly.

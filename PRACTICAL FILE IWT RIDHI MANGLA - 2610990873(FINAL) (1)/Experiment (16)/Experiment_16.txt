@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 16
+
+Description of Experiment:
+Develop any webpage with pseudo-classes and pseudoelements. Use pseudo elements ::before and ::after to insert decorative or functional content without modifying HTML.
+
+Conclusion:
+Through this practical, I learned how to use CSS pseudo-classes and pseudo-elements to improve the appearance and interactivity of a webpage. I understood how pseudoclasses such as :hover, :focus, :first-child and :last-child apply styles to elements in different states. I also learned how ::before and ::after insert additional content without changing the HTML structure.

@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 15
+
+Description of Experiment:
+A news portal needs to work across mobile phones, tablets, and desktops. Create a responsive webpage using viewport units, relative units, breakpoints, and media queries.
+
+Conclusion:
+Through this practical, I learned how to create a responsive news portal using HTML and CSS. I understood the use of viewport units, relative units, breakpoints and media queries to adjust webpage layouts for mobile phones, tablets and desktop screens.

@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 13
+
+Description of Experiment:
+Design a product/service card layout using margins, padding, borders, backgrounds, width, height, and the CSS box-sizing property.
+
+Conclusion:
+This program demonstrates the use of CSS box model properties to design an attractive product and service card layout. It uses margin, padding, borders, background colours, width, height and the boxsizing property to arrange and style the cards properly. The boxsizing: border-box property helps maintain the specified dimensions of each card by including padding and borders within its total width and height.

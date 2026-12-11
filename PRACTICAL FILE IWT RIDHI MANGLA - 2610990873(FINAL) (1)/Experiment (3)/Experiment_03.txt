@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 3
+
+Description of Experiment:
+Build a department webpage using semantic HTML5 elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>.
+
+Conclusion:
+Through this experiment, I learned how to create a well-structured and informative department webpage using HTML5 semantic elements such as <header>, <nav>, <section>, <article>, <aside>, and <footer>. I understood the importance and use of each semantic element in organizing webpage content. I also learned how to create navigation links, divide information into different sections, display course details, use ordered and unordered lists, and create tables to present information. This experiment improved my understanding of HTML5 and helped me learn how to design a properly organized and userfriendly webpage for a college department.

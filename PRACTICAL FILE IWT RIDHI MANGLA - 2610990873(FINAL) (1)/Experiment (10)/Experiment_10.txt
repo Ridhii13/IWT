@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 10
+
+Description of Experiment:
+Improve the college/student webpage by implementing semantic HTML elements, meaningful labels, alternative text for images, accessible form controls, keyboard friendly navigation, and appropriate accessibility features to make the webpage usable by a wider range of users.
+
+Conclusion:
+Through this practical, I learned how to create an accessible college student portal using semantic HTML elements such as <header>, <nav>, <main>, <section>, and <footer>. I understood how to use meaningful labels, alternative text for images, and accessible form controls to make the webpage easier to understand and use. I also learned how attributes like for, id, required, and arialabel improve accessibility. Additionally, I understood the importance of keyboard-friendly navigation and proper form organization in making a webpage usable for a wider range of users.

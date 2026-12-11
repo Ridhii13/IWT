@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 21
+
+Description of Experiment:
+A responsive college event webpage contains multiple images, CSS files, and media resources. Test the webpage on different browsers and screen sizes, identify compatibility issues, and optimize its images, CSS, and media resources to improve loading performance.
+
+Conclusion:
+Through this practical, I learned how to develop and test a responsive college event webpage. I understood how to check browser compatibility, identify layout issues and test different screen sizes using Browser Developer Tools. I also learned how image optimization, lazy loading, CSS optimization and performance testing help improve webpage loading speed and overall performance.

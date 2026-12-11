@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 1
+
+Description of Experiment:
+Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools.
+
+Conclusion:
+Through this experiment, I learned about Client–Server Architecture and understood how a client communicates with a server to request and receive information. I learned about HTTP requests and responses, including their role in transferring data between the client and server. I also gained practical knowledge of using Browser Developer Tools to inspect network activities, view request methods, response status codes and other important details. This experiment helped me understand how websites work and how communication takes place over the internet.

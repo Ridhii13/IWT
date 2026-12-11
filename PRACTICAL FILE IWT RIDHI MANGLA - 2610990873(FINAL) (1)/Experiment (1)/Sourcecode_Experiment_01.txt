@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experiment 1 - Client-Server Architecture</title>
+</head>
+<body>
+  <h1>Experiment No. 1</h1>
+  <p><b>Aim:</b> Explain Client–Server Architecture and observe HTTP Requests and
+  Responses using Browser Developer Tools.</p>
+  <p><i>This experiment has no program source code. It is a browser observation
+  exercise, so the output is recorded as a screenshot in the practical file.</i></p>
+  <h2>Scenario</h2>
+  <ol>
+    <li>The client (web browser) sends an HTTP request to the web server when a user opens a webpage.</li>
+    <li>The server processes the request and responds with the requested webpage or other resources.</li>
+    <li>Browser Developer Tools are used to observe HTTP requests and responses in the Network tab.</li>
+    <li>The request URL, HTTP method, status code, response headers, and loading time are observed.</li>
+    <li>The experiment demonstrates communication between a client and a server using the HTTP protocol.</li>
+  </ol>
+</body>
+</html>

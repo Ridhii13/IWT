@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 11
+
+Description of Experiment:
+Create a webpage and style it using inline, internal, and external CSS, demonstrating selectors, colors, units, typography, and basic text styling.
+
+Conclusion:
+Through this practical, I learned how to create and style an informative college webpage using HTML and CSS. I understood how to use inline, internal, and external CSS to apply different styles to webpage elements. I also learned about different CSS selectors, such as element, class, and ID selectors, to style specific parts of a webpage. Additionally, I understood how to use different colours, units, typography, and text styling properties like font-family, font-size, text-align, and text-decoration. This practical helped me understand how CSS can improve the appearance, layout, spacing, and readability of a webpage and make it more attractive and user-friendly.

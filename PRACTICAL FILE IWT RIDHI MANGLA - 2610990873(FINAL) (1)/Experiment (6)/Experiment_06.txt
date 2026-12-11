@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 6
+
+Description of Experiment:
+A college wants to collect student information through an online registration portal. Create an HTML5 form using text fields, password fields, radio buttons, checkboxes, dropdown lists, text areas, and buttons.
+
+Conclusion:
+Through this practical, I learned how to create a student registration form using HTML5. I learned to use the <form> and <input> elements to create text fields, password fields, email fields, radio buttons, and checkboxes. I also learned to create dropdown lists using <select> and <option>, and larger text areas using <textarea>. Additionally, I understood the use of <label>, submit, and reset buttons. Overall, this practical improved my understanding of collecting student information through HTML forms.

@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 2
+
+Description of Experiment:
+Create a basic HTML5 webpage for a personal profile demonstrating the HTML5 document structure, headings, paragraphs, text formatting, comments, and hyperlinks.
+
+Conclusion:
+Through this experiment, I learned how to create a basic personal profile webpage using HTML5. I understood the basic structure of an HTML5 document and the use of different heading and paragraph tags to organize content. I also learned how to apply text formatting elements such as bold, italic and underline, add comments in HTML code, and create hyperlinks to connect webpages. This experiment improved my understanding of basic HTML5 elements and helped me develop the skills required to create a simple and wellstructured personal webpage.

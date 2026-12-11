@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 4
+
+Description of Experiment:
+Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links.
+
+Conclusion:
+Through this experiment, I learned how to develop a course information webpage using HTML. I understood the use of ordered and unordered lists, nested lists, tables, hyperlinks and navigation links to organize and display information effectively. I also learned how to create tables using <table>, <tr>, <th> and <td> elements and connect different sections of a webpage using hyperlinks. This experiment improved my understanding of HTML and helped me learn how to present course details, subjects and educational resources in a well-organized and user-friendly manner.

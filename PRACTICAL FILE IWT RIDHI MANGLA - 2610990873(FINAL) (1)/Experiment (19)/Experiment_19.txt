@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 19
+
+Description of Experiment:
+Build a student portal interface using Bootstrap Navbar, responsive navigation, forms, buttons, cards, and grid components.
+
+Conclusion:
+Through this practical, I learned how to build a student portal interface using Bootstrap components. I understood how to create responsive navigation bars, forms, buttons, cards and grid layouts. I also learned how Bootstrap utility classes help in designing an attractive and responsive webpage with less CSS code.

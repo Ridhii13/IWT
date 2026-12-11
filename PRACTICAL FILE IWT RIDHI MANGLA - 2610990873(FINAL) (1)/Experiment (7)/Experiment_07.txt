@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 7
+
+Description of Experiment:
+Enhance the student registration form by implementing HTML5 validation using required, pattern, min, max, minlength, maxlength, email, and other appropriate attributes.
+
+Conclusion:
+Through this practical, I learned how to implement HTML5 form validation in a student registration form. I understood the use of attributes such as required, pattern, min, max, minlength, and maxlength to restrict and validate user input. I also learned how the email input type checks email format and how validation prevents users from submitting incorrect or incomplete information. Overall, this practical improved my understanding of creating accurate and user-friendly forms using HTML5 validation.

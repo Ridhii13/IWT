@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 17
+
+Description of Experiment:
+Develop a website by applying CSS transforms, transitions, and keyframe animations to images, buttons, cards, and other interface elements.
+
+Conclusion:
+Through this practical, I learned how to apply CSS transforms, transitions and keyframe animations to different webpage elements. I understood how to rotate, scale and move elements using transforms, create smooth effects using transitions and apply continuous animations using @keyframes.

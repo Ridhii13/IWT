@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 24
+
+Description of Experiment:
+Develop and deploy a complete responsive website integrating HTML5, CSS3, Bootstrap, testing, optimization, and deployment techniques as a mini project.
+
+Conclusion:
+Thus, a complete responsive college website was developed using HTML5, CSS3 and Bootstrap. Different Bootstrap components were integrated to create an attractive and user-friendly layout. The website was tested across different screen sizes, and optimization techniques were applied to improve its performance. Finally, the website can be uploaded to GitHub and deployed using GitHub Pages.

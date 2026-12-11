@@ -1,0 +1,11 @@
+Name: Ridhi Mangla
+Roll No: 2610990873
+
+Subject: Introduction to Web Technologies (26CSE0106)
+Practical File - Experiment No. 18
+
+Description of Experiment:
+Develop a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+Conclusion:
+Through this practical, I learned how to create a responsive webpage using the Bootstrap Grid System and Utility Classes. I understood the use of containers, rows and columns to arrange content and utility classes to apply spacing, colours, alignment, shadows and other styling properties.
